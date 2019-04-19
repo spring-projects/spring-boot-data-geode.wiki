@@ -8,6 +8,8 @@ The purpose of this matrix is to give users an overview of the dependencies and 
 
 https://user-images.githubusercontent.com/5247119/56440941-0b934100-62a0-11e9-97c7-e4b36e65b4f6.jpg[SBDG-Diagram]
 
+image::https://user-images.githubusercontent.com/5247119/56440941-0b934100-62a0-11e9-97c7-e4b36e65b4f6.jpg[SBDG Diagram]
+
 == Matrix
 
 .Spring Project Acronym Definitions
