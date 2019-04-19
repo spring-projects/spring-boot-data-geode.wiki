@@ -1,1 +1,0 @@
-Welcome to the Spring Boot for Apache Geode & Pivotal GemFire project Wiki page.
