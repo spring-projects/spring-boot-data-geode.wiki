@@ -8,11 +8,21 @@ The purpose of this matrix is to give users an overview of the dependencies and 
 
 #Matrix
 
-SBDG == Spring Boot for Apache Geode/Pivotal GemFire
-SD   == Spring Data
-SDG  == Spring Data for Apache Geode/Pivotal GemFire
-SSDG == Spring Session for Apache Geode/Pivotal GemFire
+.Spring Project Acronym Definitions
+[width="90%",options="header"]
+|=============================================================
+| Acronym | Definition                                       |
+| SBDG    | Spring Boot for Apache Geode/Pivotal GemFire     |
+| SD      | Spring Data                                      |
+| SDG     | Spring Data for Apache Geode/Pivotal GemFire     |
+| SSDG    | Spring Session for Apache Geode/Pivotal GemFire  |
+|=============================================================
 
+
+.Spring Project Version Compatibility Matrix
+[width="90%",options="header"]
+|========================================================================================================================
 | SBDG  | Latest   | Spring Boot   | SDG            | SSDG          | Spring Framework | Apache Geode | Pivotal GemFire |
 |------------------|---------------|----------------|---------------|------------------|--------------|-----------------|
 | 1.0.x | 1.0.0.M4 | 2.0.8.RELEASE | 2.0.13.RELEASE | 2.0.8.RELEASE | 5.0.12.RELEASE   | 1.2.1        | 9.1.1           |
+|========================================================================================================================
