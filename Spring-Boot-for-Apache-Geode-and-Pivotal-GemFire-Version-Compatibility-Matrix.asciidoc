@@ -26,3 +26,5 @@ NOTE: The following table scrolls horizontally.  Scroll to see the Apache Geode 
 | SBDG  | Latest   | Spring Boot   | SDG            | SSDG          | Spring Framework | Apache Geode | Pivotal GemFire  
 | 1.0.x | 1.0.0.M4 | 2.0.8.RELEASE | 2.0.13.RELEASE | 2.0.8.RELEASE | 5.0.12.RELEASE   | 1.2.1        | 9.1.1            
 |========================================================================================================================
+
+For the SDG specific https://github.com/spring-projects/spring-data-gemfire/wiki/Spring-Data-for-Pivotal-GemFire-Version-Compatibility-Matrix[Version Compatibility Matrix], please follow the https://github.com/spring-projects/spring-data-gemfire/wiki/Spring-Data-for-Pivotal-GemFire-Version-Compatibility-Matrix[link].
