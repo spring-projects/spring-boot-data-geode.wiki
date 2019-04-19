@@ -10,10 +10,11 @@ The purpose of this matrix is to give users an overview of the dependencies and 
 [width="90%",options="header"]
 |=============================================================
 | Acronym | Definition                                        
-| SBDG    | Spring Boot for Apache Geode/Pivotal GemFire      
-| SD      | Spring Data                                       
-| SDG     | Spring Data for Apache Geode/Pivotal GemFire      
-| SSDG    | Spring Session for Apache Geode/Pivotal GemFire   
+| SBDG    | https://github.com/spring-projects/spring-boot-data-geode[Spring Boot for Apache Geode / Pivotal GemFire]
+| SD      | https://spring.io/projects/spring-data[Spring Data]
+| SDG     | Spring Data for https://github.com/spring-projects/spring-data-geode[Apache Geode] / https://github.com/spring-projects/spring-data-gemfire[Pivotal GemFire]
+| SSDG    | https://github.com/spring-projects/spring-session-data-geode[Spring Session for Apache Geode / Pivotal GemFire]
+| STDG    | https://github.com/spring-projects/spring-test-data-geode[Spring Test for Apache Geode / Pivotal GemFire]
 |=============================================================
 
 image::https://user-images.githubusercontent.com/5247119/56440941-0b934100-62a0-11e9-97c7-e4b36e65b4f6.jpg[SBDG Diagram]
