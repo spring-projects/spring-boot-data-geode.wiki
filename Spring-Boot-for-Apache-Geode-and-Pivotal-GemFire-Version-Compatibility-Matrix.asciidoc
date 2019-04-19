@@ -18,6 +18,7 @@ The purpose of this matrix is to give users an overview of the dependencies and 
 | SSDG    | Spring Session for Apache Geode/Pivotal GemFire   
 |=============================================================
 
+NOTE: the following table scrolls horizontally.  Scroll to see the Apache Geode & Pivotal GemFire Versions.
 
 .Spring Project Version Compatibility Matrix
 [width="90%",options="header"]
