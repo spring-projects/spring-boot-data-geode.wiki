@@ -38,6 +38,4 @@ https://github.com/spring-projects/spring-boot-data-geode/blob/1.2.0.M2/gradle.p
 
 |========================================================================================================================
 
-NOTE: SBDG 1.2 is not yet in development; it is simply a preview of what is to be.
-
 For the SDG specific https://github.com/spring-projects/spring-data-gemfire/wiki/Spring-Data-for-Pivotal-GemFire-Version-Compatibility-Matrix[Version Compatibility Matrix], please follow the https://github.com/spring-projects/spring-data-gemfire/wiki/Spring-Data-for-Pivotal-GemFire-Version-Compatibility-Matrix[link].
