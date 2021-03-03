@@ -45,5 +45,3 @@ https://github.com/spring-projects/spring-boot-data-geode/blob/1.2.13.RELEASE/gr
 
 
 |========================================================================================================================
-
-For the SDG specific https://github.com/spring-projects/spring-data-gemfire/wiki/Spring-Data-for-Pivotal-GemFire-Version-Compatibility-Matrix[Version Compatibility Matrix], please follow the https://github.com/spring-projects/spring-data-gemfire/wiki/Spring-Data-for-Pivotal-GemFire-Version-Compatibility-Matrix[link].
