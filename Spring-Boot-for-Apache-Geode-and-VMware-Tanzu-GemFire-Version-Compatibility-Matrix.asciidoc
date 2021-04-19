@@ -1,8 +1,8 @@
 == Introduction
 
-_Spring Boot for Apache Geode & Pivotal GemFire_ (SBDG) is a Spring project building on _Spring Boot_, _Spring Data for Apache Geode/Pivotal GemFire_ (SDG) and _Spring Session for Apache Geode/Pivotal GemFire_ (SSDG), and ultimately the core _Spring Framework_ itself, to apply Spring concepts and Spring's highly powerful and consistent programming model to reliably, quickly and easily build either Apache Geode or Pivotal GemFire applications in a Spring context.
+_Spring Boot for Apache Geode_ (SBDG) is a Spring project building on _Spring Boot_, _Spring Data for Apache Geode_ (SDG) and _Spring Session for Apache Geode_ (SSDG), and ultimately the core _Spring Framework_ itself, to apply Spring concepts and Spring's highly powerful and consistent programming model to reliably, quickly and easily build Apache Geode applications in a Spring context.
 
-SBDG is a culmination of Spring Boot, SDG and SSDG and so, it is the most logical place to start when building Apache Geode or Pivotal GemFire applications with Spring.  It is an elegant blend of both "_convention_" (via Auto-configuration) and "_choice_", where _Spring Boot_ quietly backs away when you express explicit configuration to customize the behavior of your Spring application.
+SBDG is a culmination of Spring Boot, SDG and SSDG and so, it is the most logical place to start when building Apache Geode applications with Spring.  It is an elegant blend of both "_convention_" (via Auto-configuration) and "_choice_", where _Spring Boot_ quietly backs away when you express explicit configuration to customize the behavior of your Spring application.
 
 The purpose of this matrix is to give users an overview of the dependencies and compatible versions of all related Spring projects.
 
@@ -10,23 +10,23 @@ The purpose of this matrix is to give users an overview of the dependencies and 
 [width="90%",options="header"]
 |=============================================================
 | Acronym | Definition                                        
-| SBDG    | https://github.com/spring-projects/spring-boot-data-geode[Spring Boot for Apache Geode / Pivotal GemFire]
+| SBDG    | https://github.com/spring-projects/spring-boot-data-geode[Spring Boot for Apache Geode]
 | SD      | https://spring.io/projects/spring-data[Spring Data]
-| SDG     | Spring Data for https://github.com/spring-projects/spring-data-geode[Apache Geode] / https://github.com/spring-projects/spring-data-gemfire[Pivotal GemFire]
-| SSDG    | https://github.com/spring-projects/spring-session-data-geode[Spring Session for Apache Geode / Pivotal GemFire]
-| STDG    | https://github.com/spring-projects/spring-test-data-geode[Spring Test for Apache Geode / Pivotal GemFire]
+| SDG     | Spring Data for https://github.com/spring-projects/spring-data-geode[Apache Geode]
+| SSDG    | https://github.com/spring-projects/spring-session-data-geode[Spring Session for Apache Geode]
+| STDG    | https://github.com/spring-projects/spring-test-data-geode[Spring Test for Apache Geode]
 |=============================================================
 
 image::https://user-images.githubusercontent.com/5247119/56440941-0b934100-62a0-11e9-97c7-e4b36e65b4f6.jpg[SBDG Diagram]
 
 == Version Compatibility Matrix
 
-NOTE: The following table scrolls horizontally.  Scroll to see the Apache Geode & Pivotal GemFire Versions.
+NOTE: The following table scrolls horizontally.  Scroll to see the Apache Geode [& VMware Tanzu GemFire, formerly Pivotal GemFire] Versions.
 
 .Spring Project Version Compatibility Matrix
 [width="100%",options="header"]
 |========================================================================================================================
-| SBDG  | Latest   | Spring Boot   | SDG            | SSDG           | STDG           | Spring Framework | Apache Geode | Pivotal GemFire  
+| SBDG  | Latest   | Spring Boot   | SDG            | SSDG           | STDG           | Spring Framework | Apache Geode | VMware Tanzu GemFire  
 | 1.0.x | 1.0.1.RELEASE | https://github.com/spring-projects/spring-boot-data-geode/blob/1.0.1.RELEASE/gradle.properties#L8[2.0.9.RELEASE] | https://github.com/spring-projects/spring-boot-data-geode/blob/1.0.1.RELEASE/gradle.properties#L12[2.0.14.RELEASE] | https://github.com/spring-projects/spring-boot-data-geode/blob/1.0.1.RELEASE/gradle.properties#L14[2.0.9.RELEASE] | https://github.com/spring-projects/spring-boot-data-geode/blob/1.0.1.RELEASE/gradle.properties#L11[0.0.2.RELEASE] | https://github.com/spring-projects/spring-boot-data-geode/blob/1.0.1.RELEASE/gradle.properties#L7[5.0.14.RELEASE]   | https://github.com/spring-projects/spring-boot-data-geode/blob/1.0.1.RELEASE/gradle.properties#L2[1.2.1]        | https://github.com/spring-projects/spring-boot-data-geode/blob/1.0.1.RELEASE/gradle.properties#L6[9.1.1]            
 |       | 1.0.2.BUILD-SNAPSHOT | https://github.com/spring-projects/spring-boot-data-geode/blob/1.0.x/gradle.properties#L8[2.0.9.RELEASE] | https://github.com/spring-projects/spring-boot-data-geode/blob/1.0.x/gradle.properties#L12[2.0.14.RELEASE] | https://github.com/spring-projects/spring-boot-data-geode/blob/1.0.x/gradle.properties#L14[2.0.9.RELEASE] | https://github.com/spring-projects/spring-boot-data-geode/blob/1.0.x/gradle.properties#L11[0.0.2.RELEASE] | https://github.com/spring-projects/spring-boot-data-geode/blob/1.0.x/gradle.properties#L7[5.0.14.RELEASE]   | https://github.com/spring-projects/spring-boot-data-geode/blob/1.0.x/gradle.properties#L2[1.2.1]        | https://github.com/spring-projects/spring-boot-data-geode/blob/1.0.x/gradle.properties#L6[9.1.1]            
 | 1.1.x | 1.1.11.RELEASE | https://github.com/spring-projects/spring-boot-data-geode/blob/1.1.11.RELEASE/gradle.properties#L8[2.1.18.RELEASE] | https://github.com/spring-projects/spring-boot-data-geode/blob/1.1.11.RELEASE/gradle.properties#L10[2.1.21.RELEASE] | https://github.com/spring-projects/spring-boot-data-geode/blob/1.1.11.RELEASE/gradle.properties#L14[2.1.12.RELEASE] | https://github.com/spring-projects/spring-boot-data-geode/blob/1.1.11.RELEASE/gradle.properties#L11[0.0.8.RELEASE] | https://github.com/spring-projects/spring-boot-data-geode/blob/1.1.11.RELEASE/gradle.properties#L7[5.1.19.RELEASE]   | https://github.com/spring-projects/spring-boot-data-geode/blob/1.1.11.RELEASE/gradle.properties#L2[1.6.0]        | https://github.com/spring-projects/spring-boot-data-geode/blob/1.1.11.RELEASE/gradle.properties#L6[9.5.4]            
