@@ -21,7 +21,7 @@ image::https://user-images.githubusercontent.com/5247119/56440941-0b934100-62a0-
 
 == Version Compatibility Matrix
 
-NOTE: The following tables scroll horizontally.  Scroll to see the Apache Geode [& VMware Tanzu GemFire, formerly Pivotal GemFire] Versions.
+NOTE: The following tables scroll horizontally.  Scroll to see the Apache Geode [& VMware Tanzu GemFire, formerly Pivotal GemFire] versions, if necessary.
 
 ==== Supported Versions
 
