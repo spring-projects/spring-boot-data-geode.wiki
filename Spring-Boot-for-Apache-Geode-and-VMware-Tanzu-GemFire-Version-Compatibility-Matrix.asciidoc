@@ -6,6 +6,8 @@ SBDG is a culmination of Spring Boot, SDG and SSDG and so, it is the most logica
 
 The purpose of this matrix is to give users an overview of the dependencies and compatible versions of all related Spring projects.
 
+== Foundation
+
 .Spring Project Acronym Definitions
 [width="90%",options="header"]
 |=============================================================
